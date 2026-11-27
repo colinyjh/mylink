@@ -147,7 +147,7 @@ export class AppController {
     <div class="avatar">👨‍💻</div>
     <span class="badge">대학생 개발자</span>
     <h1 class="name">윤정환</h1>
-    <p class="bio">배움을 즐기며 꾸준히 성장하는 대학생 개발자입니다.<br>사용자에게 가치 있는 경험을 전하는 서비스를 만들어가고 있습니다.</p>
+    <p class="bio">안녕하세요! 바이브 코딩을 배우고 있는 대학생입니다.</p>
     <div class="btn-group">
       <a href="/" class="btn btn-dark">🔗 마이링크 대시보드로 이동</a>
       <a href="mailto:contact@example.com" class="btn btn-light">✉️ 이메일 보내기</a>
